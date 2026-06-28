@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMORA STUDIO | Luxury Photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="preloader" id="preloader">
+    <div class="preloader__brand">
+      <span>L</span>
+      <div class="preloader__line"></div>
+      <span>S</span>
+    </div>
+    <p>curating cinematic photography moments...</p>
+  </div>
+
+  <header class="hero-header">
+    <nav class="nav container">
+      <a class="logo" href="index.html">LUMORA<span>STUDIO</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="booking.html">Booking</a>
+        <a href="dashboard.html">Dashboard</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <div class="hero-video-wrap">
+      <video class="hero-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=1600&q=80">
+        <source src="https://cdn.coverr.co/videos/coverr-luxury-fashion-1553/1080p.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <div class="hero-grid">
+          <div class="hero-copy animate-fade-up">
+            <span class="eyebrow">Award-winning luxury studio</span>
+            <h1>Photography that feels cinematic, emotional, and timeless.</h1>
+            <p>From editorial wedding imagery to intimate brand storytelling, LUMORA STUDIO crafts unforgettable visual experiences for discerning clients worldwide.</p>
+            <div class="hero-actions">
+              <a href="booking.html" class="button button--primary">Book Now</a>
+              <a href="#portfolio" class="button button--ghost">Explore Gallery</a>
+            </div>
+          </div>
+          <div class="hero-highlights animate-fade-up delay-100">
+            <div class="highlight-card glass-card">
+              <span>20+</span>
+              <p>Years of photographic mastery</p>
+            </div>
+            <div class="highlight-card glass-card">
+              <span>1200+</span>
+              <p>Luxury shoots completed</p>
+            </div>
+            <div class="highlight-card glass-card">
+              <span>30+</span>
+              <p>International awards</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="studio-intro container" id="about">
+      <div class="intro-grid animate-fade-up">
+        <div class="intro-text">
+          <p class="eyebrow eyebrow--soft">A cinematic studio for brand, wedding, and editorial photography</p>
+          <h2>Where luxury meets storytelling in every frame.</h2>
+          <p>We build visual narratives that combine editorial styling, cinematic lighting, and a refined sense of composition. Every shoot is designed to feel intimate, emotional, and distinctly elevated.</p>
+        </div>
+        <div class="intro-stats">
+          <div class="stat-card">
+            <span>Signature</span>
+            <strong>Portrait Collections</strong>
+          </div>
+          <div class="stat-card">
+            <span>40+</span>
+            <strong>Luxury venue collaborations</strong>
+          </div>
+          <div class="stat-card">
+            <span>24/7</span>
+            <strong>Curated booking support</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="awards-section container animate-fade-up">
+      <div class="awards-card glass-card highlight-large">
+        <p class="eyebrow">Featured in</p>
+        <div class="awards-grid">
+          <span>Vogue</span>
+          <span>Dior</span>
+          <span>Leica</span>
+          <span>Sony Alpha</span>
+          <span>Awwwards</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio-preview section-split container" id="portfolio">
+      <div class="section-header animate-fade-up">
+        <p class="eyebrow">Portfolio curation</p>
+        <h2>Editorial gallery crafted to inspire every moment.</h2>
+      </div>
+      <div class="portfolio-grid animate-fade-up delay-100">
+        <article class="portfolio-card glass-card">
+          <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=1200&q=80" alt="Wedding portrait">
+          <div class="portfolio-copy">
+            <span>Wedding</span>
+            <h3>Golden hour romance</h3>
+          </div>
+        </article>
+        <article class="portfolio-card glass-card">
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1200&q=80" alt="Fashion editorial">
+          <div class="portfolio-copy">
+            <span>Fashion</span>
+            <h3>Editorial silhouettes</h3>
+          </div>
+        </article>
+        <article class="portfolio-card glass-card">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1200&q=80" alt="Couple portrait">
+          <div class="portfolio-copy">
+            <span>Couple</span>
+            <h3>Intimate cinema</h3>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="services-section container animate-fade-up delay-150">
+      <div class="section-header">
+        <p class="eyebrow">Service excellence</p>
+        <h2>Premium photography services for unforgettable stories.</h2>
+      </div>
+      <div class="services-grid">
+        <article class="service-card glass-card">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1000&q=80" alt="Wedding service">
+          <div class="service-copy">
+            <span>Wedding</span>
+            <h3>Signature wedding suites</h3>
+            <p>Full art direction, couture portraiture, and cinematic reception coverage.</p>
+            <div class="service-meta">
+              <strong>From $4500</strong>
+              <a href="booking.html" class="button button--small">Reserve</a>
+            </div>
+          </div>
+        </article>
+        <article class="service-card glass-card">
+          <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1000&q=80" alt="Brand photography">
+          <div class="service-copy">
+            <span>Brand</span>
+            <h3>Editorial brand storytelling</h3>
+            <p>Luxury product, food, and lifestyle photography for premium brands.</p>
+            <div class="service-meta">
+              <strong>From $2800</strong>
+              <a href="booking.html" class="button button--small">Reserve</a>
+            </div>
+          </div>
+        </article>
+        <article class="service-card glass-card">
+          <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=1000&q=80" alt="Portrait session">
+          <div class="service-copy">
+            <span>Portrait</span>
+            <h3>Intimate portrait sessions</h3>
+            <p>Curated light, refined styling, and a calm luxury studio experience.</p>
+            <div class="service-meta">
+              <strong>From $1200</strong>
+              <a href="booking.html" class="button button--small">Reserve</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="booking-teaser container animate-fade-up delay-200">
+      <div class="booking-card glass-card">
+        <div>
+          <p class="eyebrow">Booking experience</p>
+          <h2>Seamless luxury booking with curated selections.</h2>
+          <p>Select your event, choose a preferred photographer, and preview a refined shooting package with live pricing.</p>
+        </div>
+        <a href="booking.html" class="button button--primary">View Booking</a>
+      </div>
+    </section>
+
+    <section class="photographer-section container animate-fade-up delay-250">
+      <div class="photographer-card glass-card">
+        <div class="photographer-copy">
+          <p class="eyebrow">The artist</p>
+          <h2>Meet Alessia Hart, founder and lead photographer.</h2>
+          <p>Her work blends editorial finesse with authentic emotion, creating imagery that feels both cinematic and intimately personal.</p>
+        </div>
+        <div class="photographer-media">
+          <img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=800&q=80" alt="Photographer portrait">
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials-section container animate-fade-up delay-300">
+      <div class="section-header">
+        <p class="eyebrow">Client stories</p>
+        <h2>Experiences shaped by refined craft and thoughtful service.</h2>
+      </div>
+      <div class="testimonials-grid">
+        <article class="testimonial-card glass-card">
+          <p>"LUMORA transformed our wedding into a cinematic masterpiece. Every photo feels like an editorial cover shoot."</p>
+          <footer>
+            <strong>Elena &amp; Marco</strong>
+            <span>Wedding couple</span>
+          </footer>
+        </article>
+        <article class="testimonial-card glass-card">
+          <p>"The team captured our brand launch with exceptional detail and a glamorous visual voice. The gallery felt curated and premium."</p>
+          <footer>
+            <strong>Maison Vale</strong>
+            <span>Luxury brand</span>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <section class="instagram-section container animate-fade-up delay-350">
+      <div class="section-header">
+        <p class="eyebrow">Social highlights</p>
+        <h2>Moments from the studio and destination shoots.</h2>
+      </div>
+      <div class="instagram-grid">
+        <div class="insta-card" style="background-image:url('https://images.unsplash.com/photo-1519183071298-a2962e056bd6?auto=format&fit=crop&w=900&q=80');"></div>
+        <div class="insta-card" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80');"></div>
+        <div class="insta-card" style="background-image:url('https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=900&q=80');"></div>
+        <div class="insta-card" style="background-image:url('https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=80');"></div>
+      </div>
+    </section>
+
+    <section class="contact-cta container animate-fade-up delay-400">
+      <div class="contact-card glass-card">
+        <div>
+          <p class="eyebrow">Ready to create</p>
+          <h2>Begin your luxury shoot with a tailored consultation.</h2>
+        </div>
+        <a href="booking.html" class="button button--primary">Schedule Consultation</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo footer-logo" href="index.html">LUMORA<span>STUDIO</span></a>
+        <p>Luxury photography studio for wedding, brand, and editorial storytelling.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="booking.html">Booking</a>
+        <a href="dashboard.html">Dashboard</a>
+      </div>
+      <div class="footer-contact">
+        <span>hello@lumora.studio</span>
+        <span>+1 212 555 0198</span>
+      </div>
+    </div>
+    <p class="footer-note">© 2026 Lumora Studio. Crafted for the connoisseur of visual luxury.</p>
+  </footer>
+</body>
+</html>

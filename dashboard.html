@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMORA STUDIO | Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="page-header container">
+      <nav class="nav">
+        <a class="logo" href="index.html">LUMORA<span>STUDIO</span></a>
+        <div class="nav-links" id="navLinksDashboard">
+          <a href="index.html">Home</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="booking.html">Booking</a>
+          <a href="#dashboard">Dashboard</a>
+        </div>
+        <button class="nav-toggle" id="navToggleDashboard" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </header>
+
+    <section class="dashboard-hero hero-compact animate-fade-up">
+      <div class="dashboard-hero-copy container">
+        <p class="eyebrow">Client & admin dashboard</p>
+        <h1>Manage your photography schedule, gallery, and bookings with premium clarity.</h1>
+      </div>
+    </section>
+
+    <section class="dashboard-grid container" id="dashboard">
+      <aside class="dashboard-sidebar glass-card animate-fade-up delay-100">
+        <div class="profile-chip">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=500&q=80" alt="Profile avatar">
+          <div>
+            <strong>Alessia Hart</strong>
+            <span>Lead photographer</span>
+          </div>
+        </div>
+        <div class="dashboard-menu">
+          <button class="menu-item active" data-panel="upcoming">Upcoming Shoots</button>
+          <button class="menu-item" data-panel="history">Booking History</button>
+          <button class="menu-item" data-panel="payments">Payments</button>
+          <button class="menu-item" data-panel="favourites">Favourites</button>
+        </div>
+      </aside>
+
+      <div class="dashboard-content">
+        <div class="dashboard-panel glass-card animate-fade-up delay-150" data-panel="upcoming">
+          <div class="panel-header">
+            <p class="eyebrow">Upcoming shoots</p>
+            <h2>Next seven days</h2>
+          </div>
+          <div class="shoot-card">
+            <div>
+              <strong>Bridgerton-inspired wedding</strong>
+              <span>June 28 · 3:30 PM · Château Belle</span>
+            </div>
+            <span class="status status--live">Confirmed</span>
+          </div>
+          <div class="shoot-card">
+            <div>
+              <strong>Fashion lookbook</strong>
+              <span>July 1 · 11:00 AM · Studio Noir</span>
+            </div>
+            <span class="status status--soft">Reserved</span>
+          </div>
+        </div>
+
+        <div class="dashboard-panel glass-card animate-fade-up delay-200" data-panel="history">
+          <div class="panel-header">
+            <p class="eyebrow">Booking history</p>
+            <h2>Recent completed projects</h2>
+          </div>
+          <ul class="history-list">
+            <li><strong>Maison Vale launch</strong><span>$11,200 · Completed</span></li>
+            <li><strong>Rosewood portrait series</strong><span>$4,750 · Completed</span></li>
+            <li><strong>Editorial autumn shoot</strong><span>$6,300 · Completed</span></li>
+          </ul>
+        </div>
+
+        <div class="dashboard-panel glass-card animate-fade-up delay-250" data-panel="payments">
+          <div class="panel-header">
+            <p class="eyebrow">Payment history</p>
+            <h2>Recent invoices</h2>
+          </div>
+          <div class="payments-grid">
+            <div class="payment-card">
+              <p>June 2026</p><strong>$22,450</strong>
+            </div>
+            <div class="payment-card">
+              <p>May 2026</p><strong>$18,900</strong>
+            </div>
+            <div class="payment-card">
+              <p>April 2026</p><strong>$15,670</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-panel glass-card animate-fade-up delay-300" data-panel="favourites">
+          <div class="panel-header">
+            <p class="eyebrow">Favourite photos</p>
+            <h2>Saved gallery moments</h2>
+          </div>
+          <div class="favourites-grid">
+            <div class="favourite-thumb" style="background-image:url('https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=600&q=80');"></div>
+            <div class="favourite-thumb" style="background-image:url('https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=600&q=80');"></div>
+            <div class="favourite-thumb" style="background-image:url('https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=600&q=80');"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

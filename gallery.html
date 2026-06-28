@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMORA STUDIO | Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="page-header container">
+      <nav class="nav">
+        <a class="logo" href="index.html">LUMORA<span>STUDIO</span></a>
+        <div class="nav-links" id="navLinksGallery">
+          <a href="index.html">Home</a>
+          <a href="booking.html">Booking</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="#gallery">Gallery</a>
+        </div>
+        <button class="nav-toggle" id="navToggleGallery" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </header>
+
+    <section class="gallery-hero hero-compact animate-fade-up">
+      <div class="gallery-hero-copy container">
+        <p class="eyebrow">LUMORA Gallery</p>
+        <h1>Editorial photography categories designed for connoisseurs.</h1>
+        <p>Explore a premium selection of wedding, fashion, lifestyle, and cinematic brand photography in a graceful editorial layout.</p>
+      </div>
+    </section>
+
+    <section class="gallery-filter container animate-fade-up delay-100">
+      <div class="filter-tools">
+        <div class="search-bar">
+          <input type="search" id="gallerySearch" placeholder="Search category or mood" aria-label="Search gallery">
+          <button aria-label="Search"><span>🔍</span></button>
+        </div>
+        <div class="filter-chips" id="filterChips">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="Wedding">Wedding</button>
+          <button class="chip" data-filter="Fashion">Fashion</button>
+          <button class="chip" data-filter="Couple">Couple</button>
+          <button class="chip" data-filter="Family">Family</button>
+          <button class="chip" data-filter="Travel">Travel</button>
+          <button class="chip" data-filter="Product">Product</button>
+          <button class="chip" data-filter="Pet">Pet</button>
+          <button class="chip" data-filter="Food">Food</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-grid container" id="gallery">
+      <article class="gallery-item glass-card" data-category="Wedding">
+        <img src="https://images.unsplash.com/photo-1534258945710-72d6f72f7f48?auto=format&fit=crop&w=900&q=80" alt="Wedding celebration">
+        <div class="gallery-info">
+          <span>Wedding</span>
+          <h3>Golden reception</h3>
+        </div>
+        <div class="gallery-actions">
+          <button class="icon-button" data-action="like">♥</button>
+          <button class="icon-button" data-action="preview">⤢</button>
+        </div>
+      </article>
+      <article class="gallery-item glass-card" data-category="Fashion">
+        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80" alt="Fashion editorial">
+        <div class="gallery-info">
+          <span>Fashion</span>
+          <h3>Studio couture</h3>
+        </div>
+        <div class="gallery-actions">
+          <button class="icon-button" data-action="like">♥</button>
+          <button class="icon-button" data-action="preview">⤢</button>
+        </div>
+      </article>
+      <article class="gallery-item glass-card" data-category="Couple">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="Couple portrait">
+        <div class="gallery-info">
+          <span>Couple</span>
+          <h3>Evening whispers</h3>
+        </div>
+        <div class="gallery-actions">
+          <button class="icon-button" data-action="like">♥</button>
+          <button class="icon-button" data-action="preview">⤢</button>
+        </div>
+      </article>
+      <article class="gallery-item glass-card" data-category="Family">
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=80" alt="Family portrait">
+        <div class="gallery-info">
+          <span>Family</span>
+          <h3>Warm family story</h3>
+        </div>
+        <div class="gallery-actions">
+          <button class="icon-button" data-action="like">♥</button>
+          <button class="icon-button" data-action="preview">⤢</button>
+        </div>
+      </article>
+      <article class="gallery-item glass-card" data-category="Travel">
+        <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=80" alt="Travel photography">
+        <div class="gallery-info">
+          <span>Travel</span>
+          <h3>Destination reverie</h3>
+        </div>
+        <div class="gallery-actions">
+          <button class="icon-button" data-action="like">♥</button>
+          <button class="icon-button" data-action="preview">⤢</button>
+        </div>
+      </article>
+      <article class="gallery-item glass-card" data-category="Product">
+        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=900&q=80" alt="Product photography">
+        <div class="gallery-info">
+          <span>Product</span>
+          <h3>Minimal product study</h3>
+        </div>
+        <div class="gallery-actions">
+          <button class="icon-button" data-action="like">♥</button>
+          <button class="icon-button" data-action="preview">⤢</button>
+        </div>
+      </article>
+      <article class="gallery-item glass-card" data-category="Pet">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=80" alt="Pet portrait">
+        <div class="gallery-info">
+          <span>Pet</span>
+          <h3>Portrait of a companion</h3>
+        </div>
+        <div class="gallery-actions">
+          <button class="icon-button" data-action="like">♥</button>
+          <button class="icon-button" data-action="preview">⤢</button>
+        </div>
+      </article>
+      <article class="gallery-item glass-card" data-category="Food">
+        <img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=900&q=80" alt="Food photography">
+        <div class="gallery-info">
+          <span>Food</span>
+          <h3>Gastronomy light</h3>
+        </div>
+        <div class="gallery-actions">
+          <button class="icon-button" data-action="like">♥</button>
+          <button class="icon-button" data-action="preview">⤢</button>
+        </div>
+      </article>
+    </section>
+
+    <div class="gallery-footer container animate-fade-up delay-200">
+      <a href="booking.html" class="button button--primary">Book a gallery shoot</a>
+      <a href="index.html" class="button button--ghost">Back to home</a>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="previewModal" aria-hidden="true">
+    <div class="preview-modal glass-card">
+      <button class="modal-close" id="closePreview" aria-label="Close preview">✕</button>
+      <img src="" alt="Preview image" id="previewImage">
+      <div class="preview-meta">
+        <div>
+          <span id="previewCategory">Editorial</span>
+          <h3 id="previewTitle">Luxury moment</h3>
+        </div>
+        <div class="preview-actions">
+          <button class="button button--small">Save</button>
+          <button class="button button--small button--ghost">Share</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

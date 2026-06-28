@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMORA STUDIO | Booking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="page-header container">
+      <nav class="nav">
+        <a class="logo" href="index.html">LUMORA<span>STUDIO</span></a>
+        <div class="nav-links" id="navLinksBooking">
+          <a href="index.html">Home</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="#booking">Booking</a>
+        </div>
+        <button class="nav-toggle" id="navToggleBooking" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </header>
+
+    <section class="booking-hero hero-compact animate-fade-up">
+      <div class="booking-hero-copy container">
+        <p class="eyebrow">Tailored booking</p>
+        <h1>Plan your luxury photography shoot with precision and care.</h1>
+        <p>Choose your date, venue style, photographer, and premium extras in a refined booking flow that adapts to your vision.</p>
+      </div>
+    </section>
+
+    <section class="booking-grid container" id="booking">
+      <div class="booking-panel glass-card animate-fade-up delay-100">
+        <div class="section-header">
+          <p class="eyebrow">Booking flow</p>
+          <h2>Your shoot details</h2>
+        </div>
+        <form class="booking-form" id="bookingForm">
+          <div class="form-row">
+            <label for="eventType">Event type</label>
+            <select id="eventType" name="eventType">
+              <option value="Wedding">Wedding</option>
+              <option value="Pre Wedding">Pre Wedding</option>
+              <option value="Engagement">Engagement</option>
+              <option value="Fashion">Fashion</option>
+              <option value="Corporate">Corporate</option>
+            </select>
+          </div>
+          <div class="form-row split">
+            <div>
+              <label for="shootDate">Preferred date</label>
+              <input type="date" id="shootDate" name="shootDate" required>
+            </div>
+            <div>
+              <label for="timeSlot">Time slot</label>
+              <select id="timeSlot" name="timeSlot">
+                <option>10:00 AM</option>
+                <option>12:30 PM</option>
+                <option>03:00 PM</option>
+                <option>05:30 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row split">
+            <div>
+              <label for="photographer">Photographer</label>
+              <select id="photographer" name="photographer">
+                <option value="Alessia Hart">Alessia Hart</option>
+                <option value="Marco Wilde">Marco Wilde</option>
+                <option value="Nina Rose">Nina Rose</option>
+              </select>
+            </div>
+            <div>
+              <label for="package">Package</label>
+              <select id="package" name="package">
+                <option value="Classic">Classic — $1800</option>
+                <option value="Signature">Signature — $3200</option>
+                <option value="Platinum">Platinum — $5200</option>
+              </select>
+            </div>
+          </div>
+          <div class="section-subheader">Extra services</div>
+          <div class="extras-grid">
+            <label class="checkbox-card">
+              <input type="checkbox" value="Styling Consultation" data-price="600">
+              <span>Styling Consultation</span>
+              <strong>+$600</strong>
+            </label>
+            <label class="checkbox-card">
+              <input type="checkbox" value="Luxury Album" data-price="950">
+              <span>Luxury Album</span>
+              <strong>+$950</strong>
+            </label>
+            <label class="checkbox-card">
+              <input type="checkbox" value="Drone Coverage" data-price="800">
+              <span>Drone Coverage</span>
+              <strong>+$800</strong>
+            </label>
+          </div>
+          <div class="form-row">
+            <label for="notes">Vision notes</label>
+            <textarea id="notes" name="notes" rows="4" placeholder="Tell us about your style, venue, and desired mood."></textarea>
+          </div>
+        </form>
+      </div>
+
+      <aside class="summary-panel glass-card animate-fade-up delay-150">
+        <div class="section-header">
+          <p class="eyebrow">Live summary</p>
+          <h2>Booking overview</h2>
+        </div>
+        <div class="summary-item">
+          <span>Event type</span>
+          <strong id="summaryEvent">Wedding</strong>
+        </div>
+        <div class="summary-item">
+          <span>Date & time</span>
+          <strong id="summaryDate">Select your date</strong>
+        </div>
+        <div class="summary-item">
+          <span>Photographer</span>
+          <strong id="summaryPhotographer">Alessia Hart</strong>
+        </div>
+        <div class="summary-item">
+          <span>Package</span>
+          <strong id="summaryPackage">Classic</strong>
+        </div>
+        <div class="summary-item extras-summary">
+          <span>Extras</span>
+          <ul id="summaryExtras"><li>None selected</li></ul>
+        </div>
+        <div class="summary-total">
+          <span>Total investment</span>
+          <strong id="summaryTotal">$1800</strong>
+        </div>
+        <button class="button button--primary" id="confirmBooking">Confirm Booking</button>
+        <p class="summary-note">A stylist will follow up within 24 hours to finalize details and venue lighting plans.</p>
+      </aside>
+    </section>
+  </div>
+</body>
+</html>
